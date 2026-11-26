@@ -8,11 +8,29 @@
 ! Source name: Xiaomi Service White List
 ! Source: https://raw.githubusercontent.com/xros/xiaomi_service_white_list/refs/heads/main/xiaomi_service_white_list.txt
 !
-||wtradv.market.xiaomi.com^
-||api.comm.miui.com^
-||statusapi.micloud.xiaomi.net^
-||i.xiaomi.com^
-||api.developer.xiaomi.com^
-||i.mi.com^
-||galleryapi.micloud.xiaomi.net^
-||cnbj1.fds.api.xiaomi.com^
+! ================= 1. 米家极客版与IoT核心白名单（必须放行） =================
+! 放行米家 IoT 设备列表、属性规范（Spec）与极客版网页加载
+@@||io.mi.com^
+@@||spec.iot.mi.com^
+@@||home.mi.com^
+@@||xiaomi.io^
+@@||cnbj1.fds.api.xiaomi.com^
+@@||cdn.cnbj1.fds.api.xiaomi.com^
+
+! 放行小米账号鉴权与极客版登录码校验
+@@||account.xiaomi.com^
+@@||api.account.xiaomi.com^
+@@||sts.api.io.mi.com^
+
+! 放行米家 App 与极客版局域网本地通信解析（排除已拉黑的 api.miwifi.com）
+@@||miwifi.com^
+@@||www.miwifi.com^
+
+! 保留你原有的基础小米云服务放行（修正为标准白名单格式）
+@@||api.comm.miui.com^
+@@||statusapi.micloud.xiaomi.net^
+@@||i.xiaomi.com^
+@@||api.developer.xiaomi.com^
+@@||i.mi.com^
+@@||galleryapi.micloud.xiaomi.net^
+
