@@ -1,0 +1,11 @@
+! ================= 2. 精准黑名单（拦截高频刷屏与遥测广告） =================
+! 精准拦截小米路由器每秒1次的高频心跳域名（不影响 miwifi.com 其他子域名）
+||api.miwifi.com^
+
+! 拦截小米设备遥测、数据统计与广告追踪（不影响极客版与设备控制）
+||data.mistat.xiaomi.com^
+||data.mistat.intl.xiaomi.com^
+||tracking.miui.com^
+||sdkconfig.ad.xiaomi.com^
+||api.ad.xiaomi.com^
+||wtradv.market.xiaomi.com^
