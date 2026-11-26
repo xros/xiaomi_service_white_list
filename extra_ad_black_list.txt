@@ -1,0 +1,76 @@
+! Google Ads
+||adservice.google.com^
+||ads.google.com^
+||afs.googlesyndication.com^
+||doubleclick.net^
+||googleadservices.com^
+||pagead2.googleadservices.com^
+||pagead2.googlesyndication.com^
+
+! Ad Networks (Ad Blocker Test)
+||fastclick.net^
+||media.net^
+
+! Amazon
+||adtago.s3.amazonaws.com^
+||advertising-api-eu.amazon.com^
+||advice-ads.s3.amazonaws.com^
+||affiliationjs.s3.amazonaws.com^
+||amazonaax.com^
+||amazonclix.com^
+||analyticsengine.s3.amazonaws.com^
+||assoc-amazon.com^
+
+! Analytics & Heatmaps
+||freshmarketer.com^
+||hotjar.com^
+||luckyorange.com^
+||mouseflow.com^
+
+! Error Trackers
+||bugsnag.com^
+||sentry.io^
+
+! Yandex
+||adfstat.yandex.ru^
+||adfox.yandex.ru^
+||appmetrica.yandex.ru^
+||extmaps-api.yandex.net^
+||metrika.yandex.ru^
+||offerwall.yandex.net^
+
+! Xiaomi
+||api.ad.xiaomi.com^
+||data.mistat.india.xiaomi.com^
+||data.mistat.rus.xiaomi.com^
+||data.mistat.xiaomi.com^
+||sdkconfig.ad.intl.xiaomi.com^
+||sdkconfig.ad.xiaomi.com^
+||tracking.rus.miui.com^
+
+! Huawei
+||grs.hicloud.com^
+||logbak.hicloud.com^
+||logservice.hicloud.com^
+||logservice1.hicloud.com^
+||metrics.data.hicloud.com^
+||metrics2.data.hicloud.com^
+
+! Samsung
+||analytics-api.samsunghealthcn.com^
+||nmetrics.samsung.com^
+||samsung-com.112.2o7.net^
+||samsungads.com^
+||smetrics.samsung.com^
+
+! Apple
+||api-adservices.apple.com^
+||books-analytics-events.apple.com^
+||iadsdk.apple.com^
+||metrics.apple.com^
+||metrics.icloud.com^
+||metrics.mzstatic.com^
+||notes-analytics-events.apple.com^
+||securemetrics.apple.com^
+||supportmetrics.apple.com^
+||weather-analytics-events.apple.com^
