@@ -1,6 +1,9 @@
 ! ==========================================
-! COMBINED ADGUARD BLACKLIST
+! COMBINED ADGUARD BLACKLIST (UPDATED)
 ! ==========================================
+
+! Newly Added / Unblocked Check (VK & Page Reload)
+||vk.com/rtrg^
 
 ! Google Ads & DoubleClick
 ||ad.doubleclick.net^
@@ -351,7 +354,6 @@
 ||tr.facebook.com^
 ||tr.snapchat.com^
 ||trk.pinterest.com^
-||vk.com/rtrg^
 ||widgets.pinterest.com^
 
 ! Yandex
