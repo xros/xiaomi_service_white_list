@@ -1,11 +1,80 @@
 ! ==========================================
-! COMBINED ADGUARD BLACKLIST (UPDATED)
+! EXPANDED ADGUARD BLACKLIST (V3)
 ! ==========================================
 
-! Newly Added / Unblocked Check (VK & Page Reload)
-||vk.com/rtrg^
+! --- Newly Added High-Leak / Broad Catch-All Rules ---
+||adservice.*^$important
+||pagead2.googlesyndication.com^$important
+||googleadservices.com^$important
+||doubleclick.net^$important
+||googlesyndication.com^$important
+||googletagmanager.com^$important
+||google-analytics.com^$important
+||adnxs.com^$important
+||criteo.com^$important
+||criteo.net^$important
+||pubmatic.com^$important
+||rubiconproject.com^$important
+||openx.net^$important
+||taboola.com^$important
+||outbrain.com^$important
+||mgid.com^$important
+||hotjar.com^$important
+||hotjar.io^$important
+||clarity.ms^$important
+||mixpanel.com^$important
+||amplitude.com^$important
+||segment.com^$important
+||segment.io^$important
+||sentry.io^$important
+||bugsnag.com^$important
+||nr-data.net^$important
+||appsflyer.com^$important
+||adjust.com^$important
+||branch.io^$important
+||bnc.lt^$important
+||kochava.com^$important
+||singular.net^$important
+||crwdcntrl.net^$important
+||bluekai.com^$important
+||rlcdn.com^$important
+||mathtag.com^$important
+||fingerprintjs.com^$important
+||fpjs.io^$important
+||scorecardresearch.com^$important
+||quantserve.com^$important
+||quantcast.com^$important
+||onetrust.com^$important
+||cookielaw.org^$important
+||cookiebot.com^$important
+||usercentrics.eu^$important
+||privacy-mgmt.com^$important
+||trustarc.com^$important
+||optimizely.com^$important
+||dynamicyield.com^$important
+||launchdarkly.com^$important
+||skimresources.com^$important
+||redirectingat.com^$important
+||viglink.com^$important
+||linksynergy.com^$important
+||awin1.com^$important
+||shareasale.com^$important
+||klaviyo.com^$important
+||onesignal.com^$important
+||braze.com^$important
+||intercom.io^$important
+||driftt.com^$important
+||marketo.net^$important
+||hubspot.com^$important
+||popads.net^$important
+||popcash.net^$important
+||exoclick.com^$important
+||juicyads.com^$important
+||trafficjunky.net^$important
+||clickadu.com^$important
+||vk.com/rtrg^$important
 
-! Google Ads & DoubleClick
+! --- Google Ads & DoubleClick ---
 ||ad.doubleclick.net^
 ||adclick.g.doubleclick.net^
 ||ads.google.com^
@@ -27,7 +96,7 @@
 ||stats.g.doubleclick.net^
 ||tpc.googlesyndication.com^
 
-! Amazon Ads & Telemetry
+! --- Amazon Ads & Telemetry ---
 ||aan.amazon.com^
 ||aax.amazon-adsystem.com^
 ||adtago.s3.amazonaws.com^
@@ -48,7 +117,7 @@
 ||rcm-na.amazon-adsystem.com^
 ||ws-na.amazon-adsystem.com^
 
-! Ad Networks, Exchanges & SSPs
+! --- Ad Networks, Exchanges & SSPs ---
 ||2975c.v.fwmrm.net^
 ||a.teads.tv^
 ||acdn.adnxs.com^
@@ -189,7 +258,7 @@
 ||webview.unityads.unity3d.com^
 ||widgets.outbrain.com^
 
-! Analytics & Error Trackers
+! --- Analytics & Error Trackers ---
 ||adm.hotjar.com^
 ||analytics.adobe.io^
 ||analytics.google.com^
@@ -204,6 +273,7 @@
 ||app.bugsnag.com^
 ||app.getsentry.com^
 ||app.posthog.com^
+||b.scorecardresearch.com^
 ||bam-cell.nr-data.net^
 ||bam.nr-data.net^
 ||browser-intake-datadoghq.com^
@@ -252,7 +322,6 @@
 ||rum.browser-intake-datadoghq.com^
 ||s.clarity.ms^
 ||sb.scorecardresearch.com^
-||b.scorecardresearch.com^
 ||script.hotjar.com^
 ||sessions.bugsnag.com^
 ||settings.luckyorange.net^
@@ -273,7 +342,7 @@
 ||www.google-analytics.com/g/collect^
 ||www.googletagmanager.com^
 
-! Tracking, Fingerprinting & Identity Resolution
+! --- Tracking, Fingerprinting & Identity Resolution ---
 ||adjust.com^
 ||api.rlcdn.com^
 ||api2.branch.io^
@@ -306,7 +375,7 @@
 ||tags.crwdcntrl.net^
 ||wzrkt.com^
 
-! Social Trackers
+! --- Social Trackers ---
 ||ad.mail.ru^
 ||ads-api.tiktok.com^
 ||ads-api.twitter.com^
@@ -354,9 +423,10 @@
 ||tr.facebook.com^
 ||tr.snapchat.com^
 ||trk.pinterest.com^
+||vk.com/rtrg^
 ||widgets.pinterest.com^
 
-! Yandex
+! --- Yandex ---
 ||adfstat.yandex.ru^
 ||adfox.yandex.ru^
 ||advertising.yandex.ru^
@@ -366,7 +436,7 @@
 ||metrika.yandex.ru^
 ||offerwall.yandex.net^
 
-! Xiaomi
+! --- Xiaomi ---
 ||api.ad.xiaomi.com^
 ||data.mistat.india.xiaomi.com^
 ||data.mistat.rus.xiaomi.com^
@@ -377,7 +447,7 @@
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
 
-! Huawei
+! --- Huawei ---
 ||ads.huawei.com^
 ||grs.hicloud.com^
 ||logbak.hicloud.com^
@@ -386,7 +456,7 @@
 ||metrics.data.hicloud.com^
 ||metrics2.data.hicloud.com^
 
-! Samsung
+! --- Samsung ---
 ||analytics-api.samsunghealthcn.com^
 ||config.samsungads.com^
 ||nmetrics.samsung.com^
@@ -394,7 +464,7 @@
 ||samsungads.com^
 ||smetrics.samsung.com^
 
-! Apple
+! --- Apple ---
 ||advertising.apple.com^
 ||api-adservices.apple.com^
 ||books-analytics-events.apple.com^
@@ -409,7 +479,7 @@
 ||weather-analytics-events.apple.com^
 ||xp.apple.com^
 
-! Other OEMs & Smart TVs (Microsoft, LG, Roku, Oppo, Vivo, etc.)
+! --- Other OEMs & Smart TVs ---
 ||a.lenovo.com^
 ||ad.lgappstv.com^
 ||adlog.vivo.com^
@@ -445,7 +515,7 @@
 ||watson.telemetry.microsoft.com^
 ||yumenetworks.com^
 
-! Consent Management (CMP)
+! --- Consent Management (CMP) ---
 ||app.usercentrics.eu^
 ||cdn.cookielaw.org^
 ||cdn.privacy-mgmt.com^
@@ -462,7 +532,7 @@
 ||sdk.privacy-center.org^
 ||sourcepoint.mgr.consensu.org^
 
-! A/B Testing & Experiment Platforms
+! --- A/B Testing & Experiment Platforms ---
 ||api.optimizely.com^
 ||cdn.dynamicyield.com^
 ||cdn.optimizely.com^
@@ -471,7 +541,7 @@
 ||logx.optimizely.com^
 ||st.dynamicyield.com^
 
-! Affiliate Networks
+! --- Affiliate Networks ---
 ||ad.linksynergy.com^
 ||api.partnerstack.com^
 ||api.viglink.com^
@@ -496,7 +566,7 @@
 ||www.tkqlhce.com^
 ||zenaps.com^
 
-! Email Tracking & Live Chat
+! --- Email Tracking & Live Chat ---
 ||a.klaviyo.com^
 ||api.onesignal.com^
 ||cdn.onesignal.com^
@@ -512,7 +582,7 @@
 ||track.hubspot.com^
 ||widget.intercom.io^
 
-! Malvertising, Popups & Cryptominers
+! --- Malvertising, Popups & Cryptominers ---
 ||clickadu.com^
 ||coinimp.com^
 ||exoclick.com^
