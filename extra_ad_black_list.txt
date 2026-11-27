@@ -1,8 +1,8 @@
 ! ==========================================
-! EXPANDED ADGUARD BLACKLIST (V3)
+! EXPANDED ADGUARD BLACKLIST (V4)
 ! ==========================================
 
-! --- Newly Added High-Leak / Broad Catch-All Rules ---
+! --- High-Leak / Broad Catch-All Rules ---
 ||adservice.*^$important
 ||pagead2.googlesyndication.com^$important
 ||googleadservices.com^$important
@@ -114,8 +114,8 @@
 ||fls-na.amazon.com^
 ||ir-na.amazon-adsystem.com^
 ||mads-eu.amazon.com^
-||rcm-na.amazon-adsystem.com^
-||ws-na.amazon-adsystem.com^
+||rcm-na.amazon.com^
+||ws-na.amazon.com^
 
 ! --- Ad Networks, Exchanges & SSPs ---
 ||2975c.v.fwmrm.net^
