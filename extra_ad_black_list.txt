@@ -1,5 +1,5 @@
 ! ==========================================
-! EXPANDED ADGUARD BLACKLIST (V4)
+! EXPANDED ADGUARD BLACKLIST (V4.1)
 ! ==========================================
 
 ! --- High-Leak / Broad Catch-All Rules ---
@@ -20,6 +20,7 @@
 ||outbrain.com^$important
 ||mgid.com^$important
 ||hotjar.com^$important
+||hotjar-analytics.com^$important
 ||hotjar.io^$important
 ||clarity.ms^$important
 ||mixpanel.com^$important
@@ -106,6 +107,7 @@
 ||amazon-adsystem.com^
 ||amazonaax.com^
 ||amazonclix.com^
+||analytics.s3.amazonaws.com^
 ||analyticsengine.s3.amazonaws.com^
 ||assoc-amazon.com^
 ||c.amazon-adsystem.com^
@@ -262,6 +264,7 @@
 ||adm.hotjar.com^
 ||analytics.adobe.io^
 ||analytics.google.com^
+||api-hotjar.com^
 ||api-js.mixpanel.com^
 ||api.amplitude.com^
 ||api.bugsnag.com^
@@ -306,7 +309,9 @@
 ||ingest.sentry.io^
 ||insights.hotjar.com^
 ||js-agent.newrelic.com^
+||luckyorange.com^
 ||metrics.adobe.com^
+||mouseflow.com^
 ||notify.bugsnag.com^
 ||o0.ingest.sentry.io^
 ||o2.mouseflow.com^
@@ -380,6 +385,7 @@
 ||ads-api.tiktok.com^
 ||ads-api.twitter.com^
 ||ads-api.x.com^
+||ads-dev.pinterest.com^
 ||ads-sg.tiktok.com^
 ||ads.linkedin.com^
 ||ads.pinterest.com^
@@ -429,16 +435,21 @@
 ! --- Yandex ---
 ||adfstat.yandex.ru^
 ||adfox.yandex.ru^
+||adsdk.yandex.ru^
 ||advertising.yandex.ru^
+||analytics.mobile.yandex.net^
+||appmetrica.yandex.com^
 ||appmetrica.yandex.ru^
 ||extmaps-api.yandex.net^
 ||mc.yandex.ru^
 ||metrika.yandex.ru^
 ||offerwall.yandex.net^
+||yandexadexchange.net^
 
 ! --- Xiaomi ---
 ||api.ad.xiaomi.com^
 ||data.mistat.india.xiaomi.com^
+||data.mistat.intl.xiaomi.com^
 ||data.mistat.rus.xiaomi.com^
 ||data.mistat.xiaomi.com^
 ||globalapi.ad.xiaomi.com^
@@ -454,6 +465,7 @@
 ||logservice.hicloud.com^
 ||logservice1.hicloud.com^
 ||metrics.data.hicloud.com^
+||metrics1.data.hicloud.com^
 ||metrics2.data.hicloud.com^
 
 ! --- Samsung ---
