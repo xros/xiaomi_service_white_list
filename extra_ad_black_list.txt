@@ -1,5 +1,5 @@
 ! ==========================================
-! EXPANDED ADGUARD BLACKLIST (V4.1)
+! EXPANDED ADGUARD BLACKLIST (V4.2)
 ! ==========================================
 
 ! --- High-Leak / Broad Catch-All Rules ---
@@ -276,6 +276,7 @@
 ||app.bugsnag.com^
 ||app.getsentry.com^
 ||app.posthog.com^
+||assets.adobedtm.com^
 ||b.scorecardresearch.com^
 ||bam-cell.nr-data.net^
 ||bam.nr-data.net^
@@ -343,6 +344,7 @@
 ||us.i.posthog.com^
 ||vars.hotjar.com^
 ||w1.luckyorange.com^
+||www.datadoghq-browser-agent.com^
 ||www.google-analytics.com^
 ||www.google-analytics.com/g/collect^
 ||www.googletagmanager.com^
@@ -403,6 +405,7 @@
 ||business-api.tiktok.com^
 ||connect.facebook.net^
 ||ct.pinterest.com^
+||d.line-scdn.net^
 ||d.reddit.com^
 ||dc.ads.linkedin.com^
 ||events.reddit.com^
